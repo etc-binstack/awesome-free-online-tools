@@ -97,6 +97,7 @@
 - [GTmetrix](https://gtmetrix.com) – Analyze website speed.  
 - [PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/) – Google site speed analysis.  
 - [Ubersuggest](https://neilpatel.com/ubersuggest/) – Keyword research and SEO analytics.  
+- [Device Tool Shed Screen Resolution Checker](https://devicetoolshed.com/screen-resolution/) – Read display and viewport dimensions and device pixel ratio on the device being tested.
 
 ---
 
