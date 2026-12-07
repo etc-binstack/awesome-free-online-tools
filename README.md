@@ -69,6 +69,7 @@
 - [Figma](https://www.figma.com) – Free UI/UX design tool.  
 - [Unsplash](https://unsplash.com) – Free high-quality stock images.  
 - [Pixlr](https://pixlr.com) – Online image editing.  
+- [Photo Tool Shed](https://phototoolshed.com/) – Resize photos, crop images, convert HEIC and WebP, and make collages in the browser without an account.
 
 ---
 
