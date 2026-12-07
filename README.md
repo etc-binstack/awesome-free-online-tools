@@ -83,6 +83,7 @@
 - [Notion](https://www.notion.so) – Notes and project management.  
 - [Trello](https://trello.com) – Visual project boards.  
 - [Google Keep](https://keep.google.com) – Quick note-taking and reminders.  
+- [Seller Tool Shed Inventory Worksheet](https://sellertoolshed.com/inventory-spreadsheet-template/) – Create a downloadable worksheet for stock counts and reorder points.  
 
 ---
 
