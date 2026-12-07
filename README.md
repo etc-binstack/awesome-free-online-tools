@@ -33,6 +33,7 @@
 - [CodePen](https://codepen.io) – Showcase and test front-end projects.  
 - [Regex101](https://regex101.com) – Advanced regex testing and explanation.  
 - [JSONLint](https://jsonlint.com) – Validate and format JSON files.  
+- [Text Tool Shed Unicode Converter](https://texttoolshed.com/unicode-converter/) – Convert between characters, Unicode code points, JavaScript escapes, and HTML entities.
 
 ---
 
