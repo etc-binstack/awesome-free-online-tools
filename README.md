@@ -97,6 +97,7 @@
 - [GTmetrix](https://gtmetrix.com) – Analyze website speed.  
 - [PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/) – Google site speed analysis.  
 - [Ubersuggest](https://neilpatel.com/ubersuggest/) – Keyword research and SEO analytics.  
+- [QR Code Shed](https://qrcodeshed.com/) – Create and check static codes for links, contacts or Wi-Fi and export SVG artwork for print.
 
 ---
 
