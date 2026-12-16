@@ -83,6 +83,7 @@
 - [Notion](https://www.notion.so) – Notes and project management.  
 - [Trello](https://trello.com) – Visual project boards.  
 - [Google Keep](https://keep.google.com) – Quick note-taking and reminders.  
+- [PaperTape](https://papertape.org/) – 149 free 100%-local browser tools for PDF editing, bank statement to Excel, AI/plagiarism checks, Mermaid/LaTeX export, HAR/.env redaction, and handwriting notebook PDFs with 0 bytes uploaded.
 
 ---
 
