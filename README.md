@@ -84,6 +84,9 @@
 - [Trello](https://trello.com) – Visual project boards.  
 - [Google Keep](https://keep.google.com) – Quick note-taking and reminders.  
 
+- [HaoTongCha](https://524900.xyz) – Pre-submission format checker for phone two-factor verification and legal-representative number checks; validates input formats and gives verification guidance, without itself verifying name-number consistency (Chinese site).
+- [HaoMaCha](https://zangxixitech.cn) – Free lookup of Chinese phone-number spam/scam/telemarketing labels; label removal is paid via a partner link (Chinese site).
+
 ---
 
 ## 🖥 Website & SEO Utilities
