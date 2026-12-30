@@ -69,6 +69,7 @@
 - [Figma](https://www.figma.com) – Free UI/UX design tool.  
 - [Unsplash](https://unsplash.com) – Free high-quality stock images.  
 - [Pixlr](https://pixlr.com) – Online image editing.  
+- [LobbyClip photo layout](https://www.lobbyclip.com/#studio) – Free, browser-local two-photo casting-board PNG with branding; optional AI video generation is paid.  
 
 ---
 
